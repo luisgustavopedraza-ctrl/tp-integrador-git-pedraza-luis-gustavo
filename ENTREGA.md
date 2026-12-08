@@ -9,7 +9,7 @@
 ## Enlace al repositorio​
 ​
 Pegar aquí la URL del repositorio de GitHub.​
-
+https://github.com/luisgustavopedraza-ctrl/tp-integrador-git-pedraza-luis-gustavo
 ​
 ## Enlace a la pull request​
 ​
@@ -43,7 +43,8 @@ git remote -v
 ## Descripción del proceso​
 ​
 Explicar brevemente cómo se creó el repositorio, qué ramas se utilizaron, qué cambios se hicieron y cómo se integraron.​
-
+El repositorio se creó utlizando github con el botón + y Crear un nuevo repositorio. Se crearon dos ramas: "agregar-titulo" y "agregar-detalle-titulo".
+Se modifico el archivo plantas.txt de la carpeta principal y se ingregaron con git merge y resolviendo los cambios hechos al principio del archivo.
 ​
 ## Problemas encontrados​
 ​
@@ -53,5 +54,5 @@ Indicar si apareció algún error, dificultad o conflicto. Explicar cómo se res
 ​
 ## Reflexión final​
 ​
-Escribir una breve reflexión sobre qué se aprendió al utilizar Git y
-GitHub.
+Escribir una breve reflexión sobre qué se aprendió al utilizar Git y GitHub.
+
