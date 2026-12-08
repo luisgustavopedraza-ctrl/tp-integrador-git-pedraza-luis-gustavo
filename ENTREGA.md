@@ -9,7 +9,7 @@
 ## Enlace al repositorio​
 ​
 Pegar aquí la URL del repositorio de GitHub.​
-https://github.com/luisgustavopedraza-ctrl/tp-integrador-git-pedraza-luis-gustavo
+https://github.com/luisgustavopedraza-ctrl/tp-integrador-git-pedraza-luis-gustavo.git
 ​
 ## Enlace a la pull request​
 ​
@@ -55,4 +55,5 @@ Indicar si apareció algún error, dificultad o conflicto. Explicar cómo se res
 ## Reflexión final​
 ​
 Escribir una breve reflexión sobre qué se aprendió al utilizar Git y GitHub.
+Adquiere mucha importancia para trabajos donde manejo versiones y poder volver para atrás si decidí no perder algo del pasado. Para el manejo de versiones en el desarrollo de software individualmente y en especial para el trabajo colaborativo.
 
